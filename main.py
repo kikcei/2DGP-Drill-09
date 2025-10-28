@@ -50,7 +50,6 @@ def render_world():
 running = True
 
 
-
 open_canvas()
 reset_world()
 # game loop
